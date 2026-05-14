@@ -1,0 +1,7 @@
+SpeechRecognition
+pyttsx3
+pydub
+pyaudio
+pycaw
+pyautogui
+Pillow
